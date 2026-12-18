@@ -130,8 +130,17 @@ function Dashboard() {
                 <tbody>
                   {readings.map((reading) => (
                     <tr key={reading.id}>
+
                       <td>
-                        {String(reading.reading_date).slice(0, 10)}
+                        {new Date(reading.reading_date).toLocaleDateString(
+                          "en-GB",
+                          {
+                            timeZone: "Asia/Kolkata",
+                            day: "2-digit",
+                            month: "2-digit",
+                            year: "numeric"
+                          }
+                        )}
                       </td>
 
                       <td>{reading.time_slot}</td>
@@ -157,6 +166,7 @@ function Dashboard() {
                           Delete
                         </button>
                       </td>
+
                     </tr>
                   ))}
                 </tbody>
@@ -172,4 +182,3 @@ function Dashboard() {
 }
 
 export default Dashboard;
-
