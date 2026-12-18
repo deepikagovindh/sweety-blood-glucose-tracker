@@ -42,8 +42,11 @@ sweety-glucose-tracker/
 ├── server/
 │   ├── config/
 │   ├── routes/
+│   ├── schema.sql
+│   ├── seed.js
 │   ├── authMiddleware.js
 │   ├── index.js
+│   ├── package.json
 │   └── .env.example
 ├── screenshots/
 ├── .gitignore
@@ -70,7 +73,8 @@ cd sweety-blood-glucose-tracker
 ### 2. Set Up the Database
 
 - Create a PostgreSQL database named `sweety_db`.
-- Create the `users` and `readings` tables with the columns required by the backend.
+- Open the database in pgAdmin.
+- Open Query Tool and execute the SQL statements from `server/schema.sql`.
 - Configure your PostgreSQL credentials in the backend `.env` file.
 
 ### 3. Set Up the Backend
@@ -84,7 +88,20 @@ Create a `.env` file inside the `server` folder using `.env.example` as a refere
 
 Add your local PostgreSQL credentials and a secure JWT secret.
 
-Start the backend:
+### 4. Insert Sample Data (Optional)
+
+Run the seed script to insert a demo user and sample glucose readings.
+
+```bash
+npm run seed
+```
+
+Demo login:
+
+- Email: `demo@sweety.com`
+- Password: `Demo@12345`
+
+### 5. Start the Backend
 
 ```bash
 npm run dev
@@ -92,9 +109,9 @@ npm run dev
 
 Backend URL: `http://localhost:5000`
 
-### 4. Set Up the Frontend
+### 6. Set Up the Frontend
 
-Open another terminal:
+Open another terminal from the project root:
 
 ```bash
 cd client
