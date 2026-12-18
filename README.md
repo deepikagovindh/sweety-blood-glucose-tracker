@@ -1,4 +1,3 @@
-
 # Sweety – Blood Glucose Tracker
 
 A full-stack web application to record, manage, and monitor daily blood glucose readings.
@@ -46,8 +45,10 @@ sweety-glucose-tracker/
 │   ├── authMiddleware.js
 │   ├── index.js
 │   └── .env.example
+├── screenshots/
 ├── .gitignore
-└── README.md
+├── README.md
+└── sweety video.mp4
 ```
 
 ## Requirements
@@ -59,20 +60,20 @@ sweety-glucose-tracker/
 
 ## Setup Instructions
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd sweety-glucose-tracker
+git clone https://github.com/deepikagovindh/sweety-blood-glucose-tracker.git
+cd sweety-blood-glucose-tracker
 ```
 
-### 2. Set up the database
+### 2. Set Up the Database
 
-Create a PostgreSQL database named `sweety_db`.
+- Create a PostgreSQL database named `sweety_db`.
+- Create the `users` and `readings` tables with the columns required by the backend.
+- Configure your PostgreSQL credentials in the backend `.env` file.
 
-Create the `users` and `readings` tables using the SQL schema provided in the project.
-
-### 3. Set up the backend
+### 3. Set Up the Backend
 
 ```bash
 cd server
@@ -91,7 +92,7 @@ npm run dev
 
 Backend URL: `http://localhost:5000`
 
-### 4. Set up the frontend
+### 4. Set Up the Frontend
 
 Open another terminal:
 
@@ -123,6 +124,16 @@ Frontend URL: `http://localhost:5173`
 - Only one reading is allowed per date and time slot.
 - Future dates are not allowed.
 - Each user can access only their own readings.
+
+## Screenshots
+
+Project screenshots are available in the [Screenshots Folder](https://github.com/deepikagovindh/sweety-blood-glucose-tracker/tree/main/screenshots).
+
+## Demo Video
+
+[View or download the project demo video](https://github.com/deepikagovindh/sweety-blood-glucose-tracker/raw/refs/heads/main/sweety%20video.mp4).
+
+GitHub may download the video instead of displaying it in the browser.
 
 ## Running the Application
 
